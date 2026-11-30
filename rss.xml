@@ -2,7 +2,7 @@
 <!-- ============================================================
      CANAL RSS 2.0 · Club de Senderismo Cumbre (club ficticio)
      ============================================================ -->
-<rss version="2.0" xmlns:atom="http://w3.org">>
+<rss version="2.0" xmlns:atom="http://w3.org">
   <channel>
     <!-- Datos del canal: obligatorios title, link y description -->
     <atom:link rel="self" type="application/rss+xml"
