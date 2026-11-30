@@ -31,5 +31,12 @@
       <guid>https://www.ejemplo.es/salidas/cumbre-norte.html</guid>
       <category>Nivel alto</category>
     </item>
+    <item>
+        <title>Salida nocturna a la Caldera</title>
+        <link>https://www.ejemplo.es/salidas/caldera-nocturna.html</link>
+        <description>Ruta de nivel medio con linterna. Plazas limitadas.</description>
+        <pubDate>Fri, 20 Nov 2026 18:00:00 +0000</pubDate>
+        <guid>https://www.ejemplo.es/salidas/caldera-nocturna.html</guid>
+     </item>
   </channel>
 </rss>
