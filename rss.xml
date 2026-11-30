@@ -5,6 +5,8 @@
 <rss version="2.0">
   <channel>
     <!-- Datos del canal: obligatorios title, link y description -->
+    <atom:link rel="self" type="application/rss+xml"
+      href="https://sofitej.github.io/cumbre/rss.xml"/>
     <title>Club de Senderismo Cumbre · Próximas salidas</title>
     <link>https://www.ejemplo.es/</link>
     <description>Avisos de las salidas y noticias del club.</description>
