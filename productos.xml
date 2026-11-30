@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Canal de productos de la tienda del club, en el formato que aceptan
+     los comparadores de precios: RSS 2.0 ampliado con el espacio de nombres g: -->
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+  <channel>
+    <title>Tienda del Club de Senderismo Cumbre</title>
+    <link>https://www.ejemplo.es/tienda</link>
+    <description>Material de montaña a la venta en la tienda del club</description>
+    <item>
+      <g:id>CUM-001</g:id>
+      <g:title>Bastones de trekking plegables</g:title>
+      <g:description>Par de bastones de aluminio, plegables en cuatro tramos.</g:description>
+      <g:link>https://www.ejemplo.es/tienda/bastones.html</g:link>
+      <g:image_link>https://www.ejemplo.es/tienda/img/bastones.jpg</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>34.90 EUR</g:price>
+    </item>
+    <item>
+      <g:id>CUM-002</g:id>
+      <g:title>Mapa de senderos de Gran Canaria</g:title>
+      <g:description>Mapa plegable a escala 1:50 000 con los caminos reales.</g:description>
+      <g:link>https://www.ejemplo.es/tienda/mapa.html</g:link>
+      <g:image_link>https://www.ejemplo.es/tienda/img/mapa.jpg</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>9.50 EUR</g:price>
+    </item>
+  </channel>
+</rss>
